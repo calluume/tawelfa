@@ -693,7 +693,7 @@ section {
 }
 
 .no-parallax {
-    z-index: 999;
+    z-index: 1000000;
 }
 
 .parallax::after {
@@ -703,9 +703,9 @@ section {
     right: 0;
     bottom: -10%;
     left: 0;
-    transform: translateZ(-1px) scale(1.5);
+    transform: translateZ(-1px) scale(1.6);
     background-size: 100%;
-    z-index: -1;
+    z-index: -1000000;
     background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url('https://live.staticflickr.com/65535/54917815493_c18f4cf4f7_b.jpg');
     background-size: cover;
     background-position: center;
