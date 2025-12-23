@@ -1,0 +1,139 @@
+<html lang="en">
+    <head>
+        <title>Tawelfa | Bookings</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no"/>
+        <link rel="icon" href="img/icon.png">
+        <link href="css/stylesheet.css" rel='stylesheet' type='text/css'/>
+        <link href="https://fonts.googleapis.com/css?family=Mansalva|Muli&display=swap" rel="stylesheet">
+        <script src="js/js.js"></script>
+
+        <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+        <script>
+          function onSubmit(token) {
+            document.getElementById("demo-form").submit();
+          }
+        </script>
+    </head>
+    <body style="margin:0px;">
+        <main>
+            <!--<div class="msg-sent" id="sent">
+                <div class="notification">
+                    <p>Request Sent</p>
+                </div>
+            </div>-->
+            <section class="no-parallax menu">
+                <div class="menu-div">
+                    <h1 class="tawelfa-title">TAWELFA</h1>
+                    <table class="menu-list">
+                        <tbody>
+                            <tr>
+                                <td class="menu-element"><a class="menu-link" href="index.html">Home</a></td> 
+                                <td class="menu-element"><a class="menu-link" href="index.html#abtMoel">About Moelfre</a></td>
+                                <td class="menu-element"><a class="menu-link" href="index.html#abtUs">About Tawelfa</a></td>
+                                <td class="menu-element"><a class="menu-link" href="">Booking</a></td>
+                                <td class="menu-element"><a class="menu-link" href="terms.html">Booking Terms</a></td> 
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <div class="front-banner" id="booking-banner"></div> <!-- Banner Image -->
+            <div class="main-container">
+                <div class="content-container">
+                    <h1 class="subtitle">Availability</h1>
+                    <p>
+                        Due to some incompatibilities, the calendar below may not work on some mobile devices.
+                        To check availability, you can also email lesley@tawelfa.com</p>
+                        <!--<iframe id="calendar" src="https://calendar.google.com/calendar/b/1/embed?showTitle=0&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0&amp;height=600&amp;wkst=2&amp;bgcolor=%23FFFFFF&amp;src=tawelfacottage%40gmail.com&amp;color=%231B887A&amp;ctz=Europe%2FLondon" frameborder="0" scrolling="no"></iframe>-->
+                        <iframe id="calendar" src="https://calendar.google.com/calendar/embed?src=tawelfacottage%40gmail.com&ctz=Europe%2FLondon" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+                        <h1 class="subtitle">Rates</h1>
+                        <table class="rates-table"><tbody id="rates-table">
+                            <tr>
+                                <td class="rates-header">Dates</td><td class="rates-header">Minimum Stay</td>
+                                <td class="rates-header">Nightly Rate</td><td class="rates-header">Weekly Rate</td>
+                            </tr>
+                        </tbody></table>
+                    <!--
+                    <p><br>Well behaved dogs are welcome with a &pound20 additional charge per week.<br><br></p>
+                    <h1 class="subtitle">Request a Booking</h1>
+                    <p><b>Request form coming soon!</b><br><br>Please email lesley@tawelfa.com if you wish to request a booking.</p>
+                    <form class="booking-form" action="" method="POST" style="display:none;">
+                        <table class="booking-table">
+                            <tbody>
+                                <tr>
+                                    <td class="booking-col"><label>Name</label><br><input name="fname" type="text"><br><br></td>
+                                    <td class="booking-col"><label>Email Address</label><br><input name="email" type="email"><br><br></td class="booking-col">
+                                </tr>
+                                <tr>
+                                    <td class="booking-col"><label>Check In Date</label><br><input name="checkIn" type="date"><br><br></td class="booking-col">
+                                    <td class="booking-col"><label>Check Out Date</label><br><input name="checkOut" type="date"><br><br></td class="booking-col">
+                                </tr>
+                            </tbody>
+                        </table>
+                        <label>Are you bringing a dog during your stay?</label><br>
+                        <table class="booking-table">
+                            <tbody>
+                                <tr>
+                                    <td class="booking-col"><input name="dog" type="radio" style="width:10%;margin-bottom:20px;"> Yes</td class="booking-col">
+                                    <td class="booking-col"><input name="dog" type="radio" style="width:10%;margin-bottom:20px;"> No</td class="booking-col">
+                                </tr>
+                            </tbody>
+                        </table class="booking-table">
+
+                        <label>Anything else you'd like to tell us?</label><br><textarea name="additional" rows="10" cols="30" id="else"></textarea><br><br>
+                        <button class="submitBtn">Submit Request</button>
+                        <button class="g-recaptcha submitBtn" data-sitekey="6LfxTNMUAAAAAKo5TiLmFpQ9dUHeayV_8FcSLeDN" data-callback='onSubmit'>Submit Request (w/ captcha)</button>
+                    </form>-->
+                </div>
+                <div class="footer-container">
+                    <p class="footer-text responsive-show-600"><img src="img/pasc_logo.png" class="pasc-logo"></p>
+                    <table class="footer-table"><tbody><tr>
+                        <td>
+                            <p class="footer-text">
+                                <div class="social-img" id="fb-img" onclick="window.location=`https:\/\/www.facebook.com/GwelyrAfon/`"></div>
+                                <div class="social-img" id="tp-img" onclick="window.location=`https:\/\/www.tripadvisor.co.uk/VacationRentalReview-g552028-d2722152-Tawelfa-Moelfre_Anglesey_North_Wales_Wales.html`"></div>
+                                <div class="social-img" id="ml-img" onclick="window.location=`mailto:lesley@tawelfa.com?Subject=Booking%20Request`"></div>
+                                <br>
+                                Tel: <i>+44 07986 707805</i> - Email: <i>lesley@tawelfa.com</i><br>
+                                Website created by Callum Evans (last updated <span id='last-updated'></span>)<br><br>
+                                <a href="terms.html">Booking terms and conditions</a>
+                            </p></td>
+                        <td class="responsive-hide-600"><img src="img/pasc_logo.png" class="pasc-logo"></td>
+                    </tr></tbody></table>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
+<script>
+    rates = [[new Date('January 1, 2025'), '3 Nights', 100, 600],
+             [new Date('March 28, 2025'), '3 Nights', 85, 425],
+             [new Date('May 16, 2025'), '3 Nights', 95, 575],
+             [new Date('July 11, 2025'), '1 Week', '-', 625],
+             [new Date('September 5, 2025'), '1 Week', '-', 750],
+             [new Date('October 3, 2025'), '3 Nights', 95, 650],
+             [new Date('December 19, 2025'), '3 Nights', 95, 575],
+             [new Date('January 2, 2026'), '3 Nights', 120, 600],
+             [new Date('March 27, 2026'), '3 Nights', 85, 450],
+             [new Date('May 15, 2026'), '3 Nights', 95, 595],
+             [new Date('July 10, 2026'), '3 Nights', 100, 650],
+             [new Date('September 4, 2026'), '1 Week', '-', 800]];
+
+    if (rates.length > 0) {
+        for (let i = 1; i < rates.length; i++) {
+            prev_date = new Date(rates[i - 1][0].setDate(rates[i - 1][0].getDate() + 1))
+            curr_date = new Date(rates[i][0])
+
+            if (curr_date > new Date()) {
+                date_string = `${String(prev_date.getDate()).padStart(2, '0')} ${prev_date.toLocaleString('default', { month: 'short' })} - `
+                date_string += `${String(curr_date.getDate()).padStart(2, '0')} ${curr_date.toLocaleString('default', { month: 'short' })} ${curr_date.getFullYear()}`
+                
+                if (rates[i][2] != '-') {nightly = '£'+rates[i][2]}
+                else {nightly = rates[i][2]}
+
+                document.getElementById("rates-table").innerHTML += `<tr><td class="rates-col">${date_string}</td><td>${rates[i][1]}</td><td>${nightly}</td><td>£${rates[i][3]}</td></tr>`
+            }
+        }
+    }
+</script>
