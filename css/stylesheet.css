@@ -492,6 +492,17 @@ p {
     background-size: contain !important;
 }
 
+#stripe-logo {
+    max-height: 30px;
+    margin-bottom: 20px;
+}
+
+#paypal-logo {
+    margin-left: 20px;
+    max-height: 30px;
+    margin-bottom: 20px;
+}
+
 #calendar {
     margin: 40px 0;
     width: 80%;
